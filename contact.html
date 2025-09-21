@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Cozy Corner Café</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <!-- Logo -->
+      <div class="navbar-logo">
+        <a href="index.html">
+          <img src="_images/logo.png" alt="Cozy Corner Café Logo" class="small-logo">
+        </a>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="navbar-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Menu</a></li>
+        <li><a href="enquiry.html">Enquiry</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Menu Button -->
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH BACKGROUND VIDEO -->
+  <div class="video-background">
+    <video autoplay muted loop playsinline class="background-video" preload="auto">
+      <source src="_videos/cafe-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay">
+      <h1>Get in Touch</h1>
+      <p>We’d love to hear from you!</p>
+    </div>
+  </div>
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: How to Add a Video Background to a Website -->
+  <!-- AUTHOR: @thewheelchairguy on YouTube -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: Video posted on 17 January 2021 -->
+  <!-- AVAILABLE: https://www.youtube.com/watch?v=T15_DaHuVns -->
+
+  <main>
+    <!-- CONTACT DETAILS SECTION -->
+    <section class="content">
+      <h2>Contact Information</h2>
+      <p>If you have questions, feedback, or would just like to say hello, you can reach out to us using the details below.</p>
+      <div class="contact-details">
+        <p><strong>Email:</strong> <a href="mailto:hello@cozycornercafe.com">hello@cozycornercafe.com</a></p>
+        <p><strong>Phone:</strong> +123-456-7890</p>
+        <p><strong>Address:</strong> 123 Coffee Lane, Cape Town, South Africa</p>
+      </div>
+    </section>
+
+    <!-- GOOGLE MAPS EMBED -->
+    <section class="content">
+      <h2>Find Us</h2>
+      <p>Visit us in person to experience the cozy atmosphere for yourself!</p>
+      <iframe class="map-iframe"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3303.123456789!2d28.123456789!3d-26.123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e95a123456789ab%3A0xabcdef1234567890!2sCozy%20Corner%20Caf%C3%A9!5e0!3m2!1sen!2sza!4v1690000000000!5m2!1sen!2sza"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="content">
+      <h2>Send Us a Message</h2>
+      <p>Fill in the form below and we will get back to you as soon as possible.</p>
+      <form action="#" method="post" class="contact-form">
+        <div>
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div>
+          <label for="email">Your Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </div>
+
+        <div>
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="button">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Cozy Corner Café. All rights reserved.</p>
+    <p>Email: <a href="mailto:hello@cozycornercafe.com">hello@cozycornercafe.com</a> | Phone: +123-456-7890</p>
+    <p>"Brewing memories, one cup at a time."</p>
+  </footer>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor"></div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+
+    // Hamburger Menu Toggle
+    document.querySelector('.menu-toggle').addEventListener('click', function () {
+      document.querySelector('.navbar-links').classList.toggle('active');
+    });
+  </script>
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: Responsive Navigation Bar Tutorial -->
+  <!-- AUTHOR: Coding2GO on YouTube -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: Video posted on 4 June 2023 -->
+  <!-- AVAILABLE: https://www.youtube.com/watch?v=U8smiWQ8Seg -->
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: Creating a Custom Cursor for Your Website -->
+  <!-- AUTHOR: Bridget Amana -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: N/A -->
+  <!-- AVAILABLE: https://dev.to/bridget_amana/creating-a-custom-cursor-for-your-website-2jpo -->
+
+</body>
+</html>

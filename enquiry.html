@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquiry | Cozy Corner Café</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <!-- Logo -->
+      <div class="navbar-logo">
+        <a href="index.html">
+          <img src="_images/logo.png" alt="Cozy Corner Café Logo" class="small-logo">
+        </a>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="navbar-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Menu</a></li>
+        <li><a href="enquiry.html" class="active">Enquiry</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Menu Button -->
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH BACKGROUND VIDEO -->
+  <div class="video-background">
+    <video autoplay muted loop playsinline class="background-video" preload="auto">
+      <source src="_videos/cafe-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay">
+      <h1>Enquiries & Feedback</h1>
+      <p>We'd love to hear from you</p>
+    </div>
+  </div>
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: How to Add a Video Background to a Website -->
+  <!-- AUTHOR: @thewheelchairguy on YouTube -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: Video posted on 17 January 2021 -->
+  <!-- AVAILABLE: https://www.youtube.com/watch?v=T15_DaHuVns -->
+
+  <main>
+    <!-- INTRODUCTION -->
+    <section class="content">
+      <h2>Submit Your Enquiry</h2>
+      <p>Whether you're looking to book a table, plan an event, or share feedback about your experience at Cozy Corner Café, please fill out the form below. Our team will get back to you as soon as possible.</p>
+    </section>
+
+    <!-- ENQUIRY FORM -->
+    <section class="content">
+      <form action="#" method="post" class="contact-form">
+        <!-- Full Name -->
+        <div>
+          <label for="full-name">Full Name:</label>
+          <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+        </div>
+
+        <!-- Email Address -->
+        <div>
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </div>
+
+        <!-- Phone Number -->
+        <div>
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g., +27 123 456 789" required>
+        </div>
+
+        <!-- Enquiry Type -->
+        <div>
+          <label for="enquiry-type">Type of Enquiry:</label>
+          <select id="enquiry-type" name="enquiry-type" required>
+            <option value="">-- Select an option --</option>
+            <option value="booking">Table Booking</option>
+            <option value="event">Event Hosting</option>
+            <option value="feedback">Feedback</option>
+            <option value="general">General Enquiry</option>
+          </select>
+        </div>
+
+        <!-- Message -->
+        <div>
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+        </div>
+
+        <!-- Submit Button -->
+<button type="button" class="button" onclick="alert('Enquiry submitted!')">Submit Enquiry</button>
+      </form>
+    </section>
+
+    <!-- ADDITIONAL INFO -->
+    <section class="content">
+      <h2>Why Contact Us?</h2>
+      <ul class="values-list">
+        <li><strong>Table Bookings:</strong> Reserve your spot for a cozy experience.</li>
+        <li><strong>Event Hosting:</strong> Let us help you plan special gatherings like birthdays or corporate meetings.</li>
+        <li><strong>Feedback:</strong> Share your thoughts so we can keep improving.</li>
+        <li><strong>Questions:</strong> Ask anything about our menu, services, or promotions.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Cozy Corner Café. All rights reserved.</p>
+    <p>Email: <a href="mailto:hello@cozycornercafe.com">hello@cozycornercafe.com</a> | Phone: +123-456-7890</p>
+    <p>"Brewing memories, one cup at a time."</p>
+  </footer>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor"></div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Hamburger Menu Toggle
+    document.querySelector('.menu-toggle').addEventListener('click', function () {
+      document.querySelector('.navbar-links').classList.toggle('active');
+    });
+  </script>
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: Responsive Navigation Bar Tutorial -->
+  <!-- AUTHOR: Coding2GO on YouTube -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: Video posted on 4 June 2023 -->
+  <!-- AVAILABLE: https://www.youtube.com/watch?v=U8smiWQ8Seg -->
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: Creating a Custom Cursor for Your Website -->
+  <!-- AUTHOR: Bridget Amana -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: N/A -->
+  <!-- AVAILABLE: https://dev.to/bridget_amana/creating-a-custom-cursor-for-your-website-2jpo -->
+
+</body>
+</html>

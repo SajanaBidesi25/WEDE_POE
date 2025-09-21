@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Corner Café | Home</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- MAIN CSS FILE -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        /* ===============================
+       IMAGE SIZE FIX
+    ================================= */
+        .product-card img {
+            width: 100%;
+            /* Fill the card width */
+            height: 250px;
+            /* Fixed height for uniform size */
+            object-fit: cover;
+            /* Crops image to fit without stretching */
+            border-radius: 8px;
+            /* Rounded edges */
+            margin-bottom: 15px;
+            /* Space under image */
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.05);
+            /* Subtle zoom on hover */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ===========================
+       HEADER AND NAVIGATION
+  ============================ -->
+    <header>
+        <nav class="navbar">
+            <!-- Logo -->
+            <div class="navbar-logo">
+                <a href="index.html">
+                    <img src="_images/logo.png" alt="Cozy Corner Café Logo">
+                </a>
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="navbar-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Menu</a></li>
+                <li><a href="enquiry.html">Enquiry</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- Hamburger Button for Mobile -->
+            <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+        </nav>
+    </header>
+
+    <!-- ===========================
+       HERO SECTION WITH BACKGROUND VIDEO
+  ============================ -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline class="background-video" preload="auto">
+            <source src="_videos/cafe-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay">
+            <h1>Welcome to Cozy Corner Café</h1>
+            <p>Where every cup tells a story...</p>
+        </div>
+    </div>
+
+    <main>
+        <!-- ===========================
+         INTRODUCTION SECTION
+    ============================ -->
+        <section class="content">
+            <h2>Our Mission</h2>
+            <p>
+                At Cozy Corner Café, we believe coffee is more than just a drink — it’s a lifestyle. Our mission is to
+                bring
+                people together in a warm and welcoming space, where friends and families can gather, relax, and enjoy
+                high-quality coffee and freshly prepared treats.
+            </p>
+            <p>
+                From sourcing ethically grown beans to crafting each cup with care, we are committed to excellence and
+                sustainability. When you visit Cozy Corner Café, you become part of our story — a story brewed with
+                passion,
+                community, and connection.
+            </p>
+        </section>
+
+        <!-- ===========================
+         OUR SPECIALTIES / MENU PREVIEW
+    ============================ -->
+        <section class="content">
+            <h2>Our Specialties</h2>
+            <p>Here’s a glimpse of what you can expect when you visit Cozy Corner Café.</p>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <img src="_images/menu_item1.avif" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>Rich and creamy, topped with perfect foam.</p>
+                    <strong>R35</strong>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <img src="_images/espresso.avif" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>Strong, bold, and packed with energy.</p>
+                    <strong>R25</strong>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <img src="_images/chocolate_croissant.avif" alt="Chocolate Croissant">
+                    <h3>Chocolate Croissant</h3>
+                    <p>Flaky pastry filled with decadent chocolate.</p>
+                    <strong>R30</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===========================
+         WHY CHOOSE US - CAFE STORY
+    ============================ -->
+        <section class="content">
+            <h2>Why Choose Us?</h2>
+            <img src="_images/cafe_interior.avif" alt="Cozy Café Interior">
+            <p>
+                Cozy Corner Café offers more than just delicious drinks and snacks — we provide a space to recharge,
+                connect,
+                and create memories. Whether you're stopping by for a quick coffee or spending the afternoon working on
+                a
+                project, our tranquil green-themed environment and friendly staff make every visit special.
+            </p>
+            <p>
+                We are passionate about sustainability and community engagement. Our team participates in local events,
+                supports
+                fair-trade suppliers, and continually strives to reduce our environmental footprint.
+            </p>
+        </section>
+
+        <!-- ===========================
+         VIDEO EMBEDDED SECTION
+    ============================ -->
+        <section class="content">
+            <h2>Watch the Cozy Corner Experience</h2>
+            <p>Get a glimpse of our café vibe and what makes us the favorite spot in town.</p>
+            <div class="video-container">
+                <!-- Embedded Video 1 -->
+                <iframe src="https://www.youtube.com/embed/rLaVDQy0q8Y?si=bMCDN5e1dm1D-CB5"
+                    title="Cozy Corner Café Video 1" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+
+                <!-- Embedded Video 2 -->
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/EUjfb_DWCiA?si=FzGXDWrkdXJ0iOx5"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===========================
+       FOOTER
+  ============================ -->
+    <footer>
+        <p>&copy; 2025 Cozy Corner Café. All rights reserved.</p>
+        <p>Email: <a href="mailto:hello@cozycornercafe.com">hello@cozycornercafe.com</a> | Phone: +123-456-7890</p>
+        <p>"Brewing memories, one cup at a time."</p>
+
+    </footer>
+
+    <!-- ===========================
+       JAVASCRIPT FOR INTERACTIVITY
+  ============================ -->
+    <script>
+        // Hamburger Menu Toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function () {
+            document.querySelector('.navbar-links').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

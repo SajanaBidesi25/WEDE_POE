@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Cozy Corner Café</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+      <style>
+        /* ===============================
+       IMAGE SIZE FIX
+    ================================= */
+        .product-card img {
+            width: 100%;
+            /* Fill the card width */
+            height: 250px;
+            /* Fixed height for uniform size */
+            object-fit: cover;
+            /* Crops image to fit without stretching */
+            border-radius: 8px;
+            /* Rounded edges */
+            margin-bottom: 15px;
+            /* Space under image */
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.05);
+            /* Subtle zoom on hover */
+        }
+    </style>
+</head>
+
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <!-- Logo -->
+      <div class="navbar-logo">
+        <a href="index.html">
+          <img src="_images/logo.png" alt="Cozy Corner Café Logo" class="small-logo">
+        </a>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="navbar-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Menu</a></li>
+        <li><a href="enquiry.html">Enquiry</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Menu Button -->
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH BACKGROUND VIDEO -->
+  <div class="video-background">
+    <video autoplay muted loop playsinline class="background-video" preload="auto">
+      <source src="_videos/cafe-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay">
+      <h1>Our Menu</h1>
+      <p>Our craft, carefully handselected just for you!</p>
+    </div>
+  </div>
+
+<section class="content">
+    <h2>Our Specialties</h2>
+    <p>Here’s a glimpse of what you can expect when you visit Cozy Corner Café.</p>
+
+    <!-- Coffee -->
+    <h3>Coffee</h3>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="_images/menu_item1.avif" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Rich and creamy, topped with perfect foam.</p>
+            <strong>R35</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/espresso.avif" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Strong, bold, and packed with energy.</p>
+            <strong>R25</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/latte.jpeg" alt="Latte">
+            <h3>Vanilla Latte</h3>
+            <p>Smooth espresso with steamed milk and vanilla.</p>
+            <strong>R40</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/iced_coffee.jpg" alt="Iced Coffee">
+            <h3>Iced Coffee</h3>
+            <p>Refreshing cold brew served over ice.</p>
+            <strong>R32</strong>
+        </div>
+    </div>
+
+    <!-- Pastries -->
+    <h3>Pastries</h3>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="_images/chocolate_croissant.avif" alt="Chocolate Croissant">
+            <h3>Chocolate Croissant</h3>
+            <p>Flaky pastry filled with decadent chocolate.</p>
+            <strong>R30</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/muffin.jpg" alt="Blueberry Muffin">
+            <h3>Blueberry Muffin</h3>
+            <p>Moist and fluffy, bursting with fresh blueberries.</p>
+            <strong>R28</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/bagel.jpg" alt="Toasted Bagel">
+            <h3>Toasted Bagel</h3>
+            <p>Served with cream cheese or butter.</p>
+            <strong>R22</strong>
+        </div>
+    </div>
+
+    <!-- Breakfast -->
+    <h3>Breakfast</h3>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="_images/omlette.jpg" alt="Omelette">
+            <h3>Cheese Omelette</h3>
+            <p>Fluffy eggs filled with cheese and herbs.</p>
+            <strong>R48</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/pancake.webp" alt="Pancakes">
+            <h3>Stack of Pancakes</h3>
+            <p>Served with syrup and butter.</p>
+            <strong>R50</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/avocado_toast.jpg" alt="Avocado Toast">
+            <h3>Avocado Toast</h3>
+            <p>Fresh avocado on sourdough bread.</p>
+            <strong>R45</strong>
+        </div>
+    </div>
+
+    <!-- Lunch -->
+    <h3>Lunch</h3>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="_images/sandwich.jpg" alt="Club Sandwich">
+            <h3>Club Sandwich</h3>
+            <p>Stacked with chicken, lettuce, tomato, and bacon.</p>
+            <strong>R55</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/quiche.jpeg" alt="Spinach Quiche">
+            <h3>Spinach Quiche</h3>
+            <p>Delicate pastry filled with egg, spinach, and cheese.</p>
+            <strong>R60</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/salad.jpg" alt="Greek Salad">
+            <h3>Greek Salad</h3>
+            <p>Fresh vegetables with olives, feta, and olive oil.</p>
+            <strong>R50</strong>
+        </div>
+    </div>
+
+    <!-- Desserts -->
+    <h3>Desserts</h3>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="_images/cheesecake.jpeg" alt="Cheesecake">
+            <h3>Cheesecake</h3>
+            <p>Creamy, smooth, and topped with fruit.</p>
+            <strong>R45</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/brownie.jpg" alt="Brownie">
+            <h3>Chocolate Brownie</h3>
+            <p>Rich, fudgy, and indulgent.</p>
+            <strong>R35</strong>
+        </div>
+    </div>
+
+    <!-- Beverages -->
+    <h3>Other Beverages</h3>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="_images/smoothie.jpg" alt="Fruit Smoothie">
+            <h3>Fruit Smoothie</h3>
+            <p>Freshly blended seasonal fruits.</p>
+            <strong>R38</strong>
+        </div>
+        <div class="product-card">
+            <img src="_images/tea.jpeg" alt="Herbal Tea">
+            <h3>Herbal Tea</h3>
+            <p>Relaxing infusion of natural herbs.</p>
+            <strong>R28</strong>
+        </div>
+    </div>
+</section>
+</body>
+</html>

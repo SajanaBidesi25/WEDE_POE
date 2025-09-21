@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Cozy Corner Café</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <!-- Logo -->
+      <div class="navbar-logo">
+        <a href="index.html">
+          <img src="_images/logo.png" alt="Cozy Corner Café Logo" class="small-logo">
+        </a>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="navbar-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="services.html">Menu</a></li>
+        <li><a href="enquiry.html">Enquiry</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Menu Button -->
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH BACKGROUND VIDEO -->
+  <div class="video-background">
+    <video autoplay muted loop playsinline class="background-video" preload="auto">
+      <source src="_videos/cafe-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay">
+      <h1>About Cozy Corner Café</h1>
+      <p>Where every cup tells a story...</p>
+    </div>
+  </div>
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: How to Add a Video Background to a Website -->
+  <!-- AUTHOR: @thewheelchairguy on YouTube -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: Video posted on 17 January 2021 -->
+  <!-- AVAILABLE: https://www.youtube.com/watch?v=T15_DaHuVns -->
+
+  <main>
+    <!-- OUR STORY -->
+    <section class="content">
+      <h2>Our Story</h2>
+      <img src="_images/cafe_interior.avif" alt="Cozy Interior" class="about-img">
+      <p>
+        Founded in 2025, <strong>Cozy Corner Café</strong> began as a simple idea: to create a warm, welcoming space where coffee lovers, students, professionals, and families can come together. 
+        Inspired by lush greenery and the comfort of freshly brewed coffee, our café offers a peaceful escape from the rush of everyday life.
+      </p>
+      <p>
+        From our carefully sourced fair-trade beans to our homemade baked goods, every detail is crafted with love and purpose. 
+        Whether you're enjoying a quiet moment alone, hosting a meeting, or catching up with friends, Cozy Corner Café is a place where memories are brewed daily.
+      </p>
+    </section>
+
+    <!-- OUR VALUES -->
+    <section class="content">
+      <h2>Our Core Values</h2>
+      <p>We take pride in upholding values that define the heart of our café:</p>
+      <ul class="values-list">
+        <li><strong>Warmth:</strong> Every guest is welcomed like family.</li>
+        <li><strong>Quality:</strong> Only the finest coffee beans and ingredients are used in every cup and dish.</li>
+        <li><strong>Sustainability:</strong> Eco-friendly practices to reduce our environmental impact.</li>
+        <li><strong>Community:</strong> A hub for creativity, collaboration, and connection.</li>
+      </ul>
+      <img src="_images/espresso.avif" alt="Coffee Cup" class="about-img-small" width="700" height="200">
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="content">
+      <h2>Why Choose Cozy Corner Café?</h2>
+      <p>
+        Cozy Corner Café is more than just a place to grab a cup of coffee — it's an experience. Our vibrant yet relaxing space is designed to help you pause, unwind, and enjoy the moment.
+        We host local events, promote sustainable practices, and provide a menu filled with delicious, handcrafted beverages and treats.
+      </p>
+      <p class="highlight">
+        Whether you’re looking for a quick espresso before work or a quiet corner to read your favorite book, 
+        Cozy Corner Café is the perfect blend of comfort, quality, and community.
+      </p>
+      <video autoplay muted loop playsinline class="section-video" preload="auto">
+        <source src="_videos/cafe-broll.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Cozy Corner Café. All rights reserved.</p>
+    <p>Email: <a href="mailto:hello@cozycornercafe.com">hello@cozycornercafe.com</a> | Phone: +123-456-7890</p>
+    <p>"Brewing memories, one cup at a time."</p>
+  </footer>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor"></div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    // Hamburger Menu Toggle
+    document.querySelector('.menu-toggle').addEventListener('click', function () {
+      document.querySelector('.navbar-links').classList.toggle('active');
+    });
+  </script>
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: Responsive Navigation Bar Tutorial -->
+  <!-- AUTHOR: Coding2GO on YouTube -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: Video posted on 4 June 2023 -->
+  <!-- AVAILABLE: https://www.youtube.com/watch?v=U8smiWQ8Seg -->
+
+  <!-- CODE ATTRIBUTION -->
+  <!-- TITLE: Creating a Custom Cursor for Your Website -->
+  <!-- AUTHOR: Bridget Amana -->
+  <!-- DATE: Accessed on 19 September 2025 -->
+  <!-- VERSION: N/A -->
+  <!-- AVAILABLE: https://dev.to/bridget_amana/creating-a-custom-cursor-for-your-website-2jpo -->
+
+</body>
+</html>
